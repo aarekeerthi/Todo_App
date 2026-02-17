@@ -1,0 +1,40 @@
+# Backend
+backend/target/
+backend/.idea/
+backend/*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Node modules (frontend)
+frontend/node_modules/
+
+# Build folders
+frontend/dist/
+frontend/build/
+
+# Maven build (backend)
+backend/todo/target/
+
+# H2 database files (if file-based later)
+*.mv.db
+*.trace.db
+
